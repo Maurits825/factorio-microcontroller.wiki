@@ -52,12 +52,12 @@ _Note: the 24-bit literal is 2's complement_
 ## Branching operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
-|GRTWF | skip _bbbb_ lines if not (W > F) | F address | 1111bbbb|
-|GRTWL | skip _bbbb_ lines if not (W > L) | Data | 1110bbbb|
-|LESSWF | skip _bbbb_ lines if not (W < F) | F address | 1101bbbb|
-|LESSWL | skip _bbbb_ lines if not (W < L) | Data | 1100bbbb|
-|EQWF | skip _bbbb_ lines if not (W == F) | F address | 0011bbbb|
-|EQWL | skip _bbbb_ lines if not (W == L) | Data | 0100bbbb|
+|GRTWF | skip _bbbb+1_ lines if not (W > F) | F address | 1111bbbb|
+|GRTWL | skip _bbbb+1_ lines if not (W > L) | Data | 1110bbbb|
+|LESSWF | skip _bbbb+1_ lines if not (W < F) | F address | 1101bbbb|
+|LESSWL | skip _bbbb+1_ lines if not (W < L) | Data | 1100bbbb|
+|EQWF | skip _bbbb+1_ lines if not (W == F) | F address | 0011bbbb|
+|EQWL | skip _bbbb+1_ lines if not (W == L) | Data | 0100bbbb|
 
 ## Input/ouput operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
