@@ -1,21 +1,21 @@
 # Opcodes
 Information about the mnemonic of the opcodes and what they do. Each instruction is stored in 32 bits, 8 bits for the opcode and 12 bits for the two inputs.  
 
-## Single Literal ALU operations
+## Double Literal ALU operations
 | Operands | Description | Literal 1 | Literal 2 | 8-bit Opcode |
 | :------ | :------ | :------ | :------ | :------ |
-| ADDWF,w | Adds W and F. Store the result in W. | F address | - |00000001|
-| ADDWF,f | Adds W and F. Store the result in F. | F address | - |10000001|
-| ADDWL | Adds W and L. Store the result in W.|Data| - |00010001|
-| SUBWF,w | Adds W and negative F. Store the result in W.|F address| - |00000010|
-| SUBWF,f | Adds W and negative F. Store the result in F.|F address| - |10000010|
-| SUBWL | Adds W and negative L. Store the result in W.|Data| - |00010010|
-| MULWF,w|Multiply W and F. Store the result in W.|F address| - |00000011|
-| MULWF,f|Multiply W and F. Store the result in F.|F address| - |10000011|
-| MULWL|Multiply W and L. Store the result in W.|Data| - |00010011|
-| DIVWF,w|Divide W by F. Store result in W.|F address| - |00000101|
-| DIVWF,f|Divide W by F. Store result in F.|F address| - |10000101|
-| DIVWL|Divide W by L. Store result in W.|Data| - |00010101|
+| ADDWL, f | Adds W and L. Store the result in F. | Data | F address | 00000001|
+| ADDLF, f | Adds L and F. Store the result in F. | Data | F address | 10000001|
+| ADDWF, f/w | Adds W and F. Store the result in W or F. | F address | Destination F address (W if 0) |00010001|
+| SUBWL, f | Adds W and negative L. Store the result in W.| Data |F address|00000010|
+| SUBLF, f | Adds L and negative F. Store the result in F.| Data |F address|10000010|
+| SUBWF, f/w | Adds W and negative F. Store the result in W or F. | F address | Destination F address (W if 0) |00010010|
+| MULWL, f|Multiply W and L. Store the result in W.| Data | F address| 00000011|
+| MULLF, f|Multiply L and F. Store the result in F.| Data | F address| 10000011|
+| MULWF, f/w|Multiply W and F. Store the result in W or F.| F address | Destination F address (W if 0) |00010011|
+| DIVWL, f|Divide W by L. Store result in W.| Data | F address| 00000101|
+| DIVLF, f|Divide L by F. Store result in F.| Data | F address| 10000101|
+| DIVWF, f/w|Divide W by F. Store the result in W or F.| F address | Destination F address (W if 0) |00010101|
 
 ## Memory operations
 | Operands| Description| Literal 1 | Literal 2 | 8-bit Opcode|
