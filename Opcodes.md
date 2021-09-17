@@ -1,37 +1,53 @@
 # Opcodes
-Information about the mnemonic of the opcodes and what they do. Each instruction is stored in 32 bits, 8 bits for the opcode and 12 bits for the two inputs.  
+Information about the mnemonic of the opcodes and what they do. Each instruction is stored in 32 bits, 8 bits for the opcode and 24 bits for the literal.  
 
-## Double Literal ALU operations
-| Operands | Description | Literal 1 | Literal 2 | 8-bit Opcode |
-| :------ | :------ | :------ | :------ | :------ |
-| ADDWL, f | Adds W and L. Store the result in F. | Data | F address | 00000001|
-| ADDLF, f | Adds L and F. Store the result in F. | Data | F address | 10000001|
-| ADDWF, f/w | Adds W and F. Store the result in W or F. | F address | Destination F address (W if 0) |00010001|
-| SUBWL, f | Adds W and negative L. Store the result in W.| Data |F address|00000010|
-| SUBLF, f | Adds L and negative F. Store the result in F.| Data |F address|10000010|
-| SUBWF, f/w | Adds W and negative F. Store the result in W or F. | F address | Destination F address (W if 0) |00010010|
-| MULWL, f|Multiply W and L. Store the result in W.| Data | F address| 00000011|
-| MULLF, f|Multiply L and F. Store the result in F.| Data | F address| 10000011|
-| MULWF, f/w|Multiply W and F. Store the result in W or F.| F address | Destination F address (W if 0) |00010011|
-| DIVWL, f|Divide W by L. Store result in W.| Data | F address| 00000101|
-| DIVLF, f|Divide L by F. Store result in F.| Data | F address| 10000101|
-| DIVWF, f/w|Divide W by F. Store the result in W or F.| F address | Destination F address (W if 0) |00010101|
+## ALU operations
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|ADDWF,w|Adds W and F. Store result in W.|F address|00000001|
+|ADDWF,f|Adds W and F. Store result in F.|F address|10000001|
+|ADDWL|Adds W and L. Store result in W.|Data|00010001|
+|SUBWF,w|Adds W and negative F. Store result in W.|F address|00000010|
+|SUBWF,f|Adds W and negative F. Store result in F.|F address|10000010|
+|SUBWL|Adds W and negative L. Store result in W.|Data|00010010|
+|MULWF,w|Multiply W and F. Store result  in W.|F address|00000011|
+|MULWF,f|Multiply W and F. Store result  in F.|F address|10000011|
+|MULWL|Multiply W and L. Store result in W.|Data|00010011|
+|DIVWF,w|Divide W by F. Store result in W.|F address|00000101|
+|DIVWF,f|Divide W by F. Store result in F.|F address|10000101|
+|DIVWL|Divide W by L. Store result in W.|Data|00010101|
+|MODWF,w|Mod W by F. Store result in W.|F address|00000110|
+|MODWF,f|Mod W by F. Store result in F.|F address|10000110|
+|MODWL|Mod W by L. Store result in W.|Data|00010110|
+|ROLF|Rotate bits left by one.|F address|00011010|
+|RORF|Rotate bits right by one.|F address|00011011|
+|INCRF|Increment by one.|F address|00011100|
+|DECRF|Decrement by one.|F address|00011101|
+|NANDWF,w|NAND W and F. Store result in W.|F address|00000111|
+|NANDWF,f|NAND W and F. Store result in F.|F address|10000111|
+|NANDWL|NAND W and L. Store result in W.|Data|00010111|
+|NORWF,w|NOR W and F. Store result in W.|F address|00001000|
+|NORWF,f|NOR W and F. Store result in F.|F address|10001000|
+|NORWL|NOR W and L. Store result in W.|Data|00011000|
+|XORWF,w|XOR W and F. Store result in W.|F address|00001001|
+|XORWF,f|XOR W and F. Store result in F.|F address|10001001|
+|XORWL|NXOR W and L. Store result in W.|Data|00011001|
 
 ## Memory operations
-| Operands| Description| Literal 1 | Literal 2 | 8-bit Opcode|
-| :------ | :------ | :------ | :------ | :------ |
-|MOVLW | Move literal to W. | Literal | - |00011110|
-|MOVWF | Move W to F. | F address | - |00011111|
-|MOVFW | Move F to W. | F address | - |00100000|
-|MOVLF | Move literal to F. | Data | F address |00100010|
-|GOTO | Goto literal. | Data | - |00100001|
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|MOVLW|Move literal to W.|Literal|00011110|
+|MOVWF|Move W to F.|F address|00011111|
+|MOVFW|Move F to W.|F address|00100000|
+|MOVLF|Move literal to F. W is F address.|Data|00100010|
+|GOTO|Goto literal.|Data|00100001|
 
 ## Input/ouput operations
-| Operands| Description | Literal 1 | Literal 2 | 8-bit Opcode |
-| :------ | :------ | :------ | :------ | ------ |
-| RIN,1 | Read input 1 to F. | F address | - |00001010|
-| RIN,2 | Read input 2 to F. | F address | - |10001010|
-| WOUTL,1 | Write literal to output 1. | Data | - |00001011|
-| WOUTL,2 | Write literal to output 2. | Data | - |10001011|
-| WOUTF,1 | Write F to output 1. | F address | - | 00001100|
-| WOUTF,2 | Write F to output 2. | F address | - | 10001100|
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|RIN,1|Read input 1 to F.|F address|00001010|
+|RIN,2|Read input 2 to F.|F address|10001010|
+|WOUTL,1|Write literal to output 1.|Data|00001011|
+|WOUTL,2|Write literal to output 2.|Data|10001011|
+|WOUTF,1|Write F to output 1.|F address|00001100|
+|WOUTF,2|Write F to output 2.|F address|10001100|
