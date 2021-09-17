@@ -49,6 +49,14 @@ _Note: the 24-bit literal is 2's complement_
 |MOVLF|Move literal to F. W is F address.|Data|00100010|
 |GOTO|Goto literal.|Data|00100001|
 
+## Single bit operations
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|GRTWF | skip _bbbb_ lines if W > F | F address | 1111bbbb|
+|GRTWL | skip _bbbb_ lines if W > L | Data | 1110bbbb|
+|LESSWF | skip _bbbb_ lines if W < F | F address | 1101bbbb|
+|LESSWL | skip _bbbb_ lines if W < L | Data | 1100bbbb|
+
 ## Input/ouput operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
