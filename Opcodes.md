@@ -58,8 +58,8 @@ _Note: the 24-bit literal is 2's complement_
 |LESSWL | skip _bbbb+1_ lines if not (W < L) | Data | 1100bbbb|
 |EQWF | Skip _bbbb+1_ lines if not (W == F) | F address | 0011bbbb|
 |EQWL | Skip _bbbb+1_ lines if not (W == L) | Data | 0100bbbb|
-|CALL| Function call. | PC | 00100010 |
-|RET| Return from function. | - | 00100011 |
+|CALL| Function call. | PC | 00100011 |
+|RET| Return from function. | - | 00100100 |
 
 ## Input/ouput operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
