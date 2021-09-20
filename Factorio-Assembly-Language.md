@@ -29,7 +29,7 @@ GOTO loop
 Lines starting with `#` are treated as comments
 
 ## Conditionals
-The syntax for conditionals is `(opcode),s 0b(literal)` where s is the number of lines to skip (0-15)
+The syntax for conditionals is `(opcode),s 0b(literal)` where _s_ is the number of lines to skip (0-15)  
 For example:
 ```
 EQWF,0 0b000000000000000000000001
