@@ -1,0 +1,29 @@
+## Opcodes
+The list for the mnemonic of the opcodes can be found here [Opcodes](opcodes).
+
+## Literal values
+The syntax for literal values is `(opcode) 0b(literal)`  
+For example:
+```
+ADDWF,w 0b000000000000000000000001
+```
+
+## Variables
+Variables are declared with `% (name) (literal)`  
+For example:
+```
+% var 0b000000000000000000000001
+ADDWF,w var
+```
+
+## Goto Labels
+Goto labels are declared with a new line `(label)`  
+For example:
+```
+loop
+ADDWF,w 0b000000000000000000000001
+GOTO loop
+```
+
+## Comments
+Lines starting with `#` are treated as comments
