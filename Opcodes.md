@@ -60,6 +60,8 @@ _Note: the 24-bit literal is 2's complement_
 |EQWL | Skip _bbbb+1_ lines if not (W == L) | Data | 0100bbbb|
 |CALL| Function call. | PC | 00100011 |
 |RET| Return from function. | - | 00100100 |
+|RETLW| Return from function and move L to W. | Data | 00100101 |
+|RETFW| Return from function and move F to W. | F address | 00100111 |
 
 ## Input/ouput operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
