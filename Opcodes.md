@@ -77,4 +77,4 @@ _Note: the 24-bit literal is 2's complement_
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
 |NOP| No operation.|-|00000100|
-|HALT|Stops the clock|-|00000000|
+|HALT|Stops the clock.|-|00000000|
