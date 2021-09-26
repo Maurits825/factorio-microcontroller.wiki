@@ -72,3 +72,9 @@ _Note: the 24-bit literal is 2's complement_
 |WOUTL,2|Write literal to output 2.|Data|10001011|
 |WOUTF,1|Write F to output 1.|F address|00001100|
 |WOUTF,2|Write F to output 2.|F address|10001100|
+
+## Other
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|NOP| No operation.|-|00000100|
+|HALT|Stops the clock|-|00000000|
