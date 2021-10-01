@@ -78,3 +78,4 @@ _Note: the 24-bit literal is 2's complement_
 | :------ | :------ | :------ | :------ |
 |NOP| No operation.|-|00000100|
 |HALT|Stops the clock.|-|00000000|
+|PULSE|Pulses the clock output.|-|00001011|
