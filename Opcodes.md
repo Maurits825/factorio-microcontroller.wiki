@@ -1,7 +1,7 @@
 # Opcodes
 Information about the mnemonic of the opcodes and what they do. Each instruction is stored in 32 bits, 8 bits for the opcode and 24 bits for the literal.
 
-## Instruction format:
+## Instruction format
 |  | 24-bit Literal| 8-bit Opcode |
 | :------: | :------: | :------: |
 | Bits: | 32-8| 8-0 |
