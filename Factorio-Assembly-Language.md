@@ -1,5 +1,5 @@
 ## Opcodes
-The list for the mnemonic of the opcodes can be found here [Opcodes](opcodes).
+The list for the mnemonic of the opcodes can be found [here](opcodes).
 
 ## Literal values
 The syntax for literal values is `(opcode) 0b(literal)`  
