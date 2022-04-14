@@ -9,12 +9,12 @@ ADDWF,w 0b000000000000000000000001
 ```
 
 ## Variables
-Variables are declared with `% (name) (literal)`  
+Variables can be used without declaring them  
 For example:
 ```
-% var 0b000000000000000000000001
-ADDWF,w var
+MOVWF var
 ```
+Will create a variable `var` and store the contents of the W register. 
 
 ## Goto Labels
 Goto labels are declared with a new line `(label)`  
