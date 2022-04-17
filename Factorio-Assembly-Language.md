@@ -9,12 +9,12 @@ ADDWF,w 0b000000000000000000000001
 ```
 
 ## Variables
-Variables can be used without declaring them.  
-For example:
+Variables can be declared with `VAR (name)`.  
+Variables can then be used for most operations, for example:
 ```
 MOVWF var
 ```
-Will create a variable `var` and store the contents of the W register.  
+Will store the contents of the W register in the `var` variable.  
 Variables are scoped within functions or the main program.
 
 ## Goto Labels
