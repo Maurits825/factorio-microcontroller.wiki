@@ -43,6 +43,7 @@ _Note: the 24-bit literal is 2's complement_
 ## Memory operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
+|VAR|Initialize a variable|Variable name|00001110|
 |MOVLW|Move literal to W.|Literal|00011110|
 |MOVWF|Move W to F.|F address|00011111|
 |MOVFW|Move F to W.|F address|00100000|
