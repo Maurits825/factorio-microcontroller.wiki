@@ -43,4 +43,4 @@ EQWF,0 0b000000000000000000000001
 ```
 
 ## Functions
-Functions can be declared with `FN (name)`. A function can be called with `CALL (name)`.
+Functions can be declared with `FN (name)`. A function can be called with `CALL (name)`. A function mused end with the `END` keyword.
