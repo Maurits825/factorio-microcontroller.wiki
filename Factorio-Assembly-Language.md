@@ -2,10 +2,16 @@
 The list for the mnemonic of the opcodes can be found [here](opcodes).
 
 ## Literal values
-The syntax for literal values is `(opcode) 0b(literal)`  
+Literal value can be written as:
+- binary: `0b0001`
+- hex: `0xABCD`
+- decimal: `0d5`
+
 For example:
 ```
-ADDWF,w 0b000000000000000000000001
+MOVLW 0b000000000000000000001111
+MOVLW 0xF
+MOVLW 0d15
 ```
 
 ## Variables
