@@ -48,11 +48,11 @@ _Note: the 24-bit literal is 2's complement_
 |MOVWF|Move W to F.|F address|00011111|
 |MOVFW|Move F to W.|F address|00100000|
 |MOVLF|Move literal to F. W is F address.|Data|00100010|
-|GOTO|Goto literal.|Data|00100001|
 
 ## Branching operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
+|GOTO|Goto literal.|Data|00100001|
 |GRTWF | Skip _bbbb+1_ lines if not (W > F) | F address | 1111bbbb|
 |GRTWL | Skip _bbbb+1_ lines if not (W > L) | Data | 1110bbbb|
 |LESSWF | Skip _bbbb+1_ lines if not (W < F) | F address | 1101bbbb|
