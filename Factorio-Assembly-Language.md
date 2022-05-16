@@ -24,13 +24,14 @@ Will store the contents of the W register in the `var` variable.
 Variables are scoped within functions or the main program.
 
 ## Goto Labels
-Goto labels are declared with a new line `(label)`  
+Goto labels are declared with a new line `(label)`.  
 For example:
 ```
 loop
 ADDWF,w 0b000000000000000000000001
 GOTO loop
 ```
+Goto labels are scoped within functions or the main program.
 
 ## Comments
 Lines starting with `#` are treated as comments
