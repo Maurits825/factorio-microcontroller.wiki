@@ -20,7 +20,7 @@ Variables can then be used for most operations, for example:
 ```
 MOVWF var
 ```
-Will store the contents of the W register in the `var` variable.  
+This will store the contents of the W register in the `var` variable.  
 Variables are scoped within functions or the main program.
 
 ## Goto Labels
