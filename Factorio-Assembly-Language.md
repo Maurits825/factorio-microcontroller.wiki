@@ -44,4 +44,15 @@ EQWF,0 0b000000000000000000000001
 ```
 
 ## Functions
-Functions can be declared with `FN (name)`. A function can be called with `CALL (name)`. A function must end with the `END` keyword.
+Functions can be declared with `FN (name) (...args)`. A function can be called with `CALL (name) (...args)`. A function must end with the `END` keyword.
+For example:
+```
+VAR a
+VAR b
+CALL outputValue a b
+ 
+FN outputValue n1 n2
+WOUTF,1 n1
+WOUTF,2 n2
+END
+```
