@@ -69,10 +69,14 @@ _Note: the 24-bit literal is 2's complement_
 | :------ | :------ | :------ | :------ |
 |RIN,1|Read input 1 to F.|F address|00001010|
 |RIN,2|Read input 2 to F.|F address|10001010|
+|RINW,1|Read input 1 to W.|-|00001111|
+|RINW,2|Read input 2 to W.|-|10001111|
 |WOUTL,1|Write literal to output 1.|Data|00001011|
 |WOUTL,2|Write literal to output 2.|Data|10001011|
 |WOUTF,1|Write F to output 1.|F address|00001100|
 |WOUTF,2|Write F to output 2.|F address|10001100|
+|WOUTW,1|Write W to output 1.|-|00010000|
+|WOUTW,2|Write W to output 2.|-|10010000|
 
 ## Other
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
