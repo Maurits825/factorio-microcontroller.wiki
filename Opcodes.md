@@ -26,19 +26,21 @@ _Note: the 24-bit literal is 2's complement_
 |MODWF,w|Mod W by F. Store result in W.|F address|00000110|
 |MODWF,f|Mod W by F. Store result in F.|F address|10000110|
 |MODWL|Mod W by L. Store result in W.|Data|00010110|
-|ROLF|Rotate bits left by one.|F address|00011010|
-|RORF|Rotate bits right by one.|F address|00011011|
+|ROLF|Rotate F bitwise left by one.|F address|00011010|
+|RORF|Rotate F bitwise right by one.|F address|00011011|
+|ROLW|Rotate W bitwise left by L.|Rotate amount|00101000|
+|RORW|Rotate W bitwise right by L.|Rotate amount|00101001|
 |INCRF|Increment by one.|F address|00011100|
 |DECRF|Decrement by one.|F address|00011101|
-|NANDWF,w|NAND W and F. Store result in W.|F address|00000111|
-|NANDWF,f|NAND W and F. Store result in F.|F address|10000111|
-|NANDWL|NAND W and L. Store result in W.|Data|00010111|
-|NORWF,w|NOR W and F. Store result in W.|F address|00001000|
-|NORWF,f|NOR W and F. Store result in F.|F address|10001000|
-|NORWL|NOR W and L. Store result in W.|Data|00011000|
-|XORWF,w|XOR W and F. Store result in W.|F address|00001001|
-|XORWF,f|XOR W and F. Store result in F.|F address|10001001|
-|XORWL|NXOR W and L. Store result in W.|Data|00011001|
+|ANDWF,w|AND W and F. Store result in W.|F address|00000111|
+|ANDWF,f|AND W and F. Store result in F.|F address|10000111|
+|ANDWL|AND W and L. Store result in W.|Data|00010111|
+|ORWF,w|OR W and F. Store result in W.|F address|00001000|
+|ORWF,f|OR W and F. Store result in F.|F address|10001000|
+|ORWL|OR W and L. Store result in W.|Data|00011000|
+|ORWF,w|OR W and F. Store result in W.|F address|00001001|
+|ORWF,f|OR W and F. Store result in F.|F address|10001001|
+|ORWL|OR W and L. Store result in W.|Data|00011001|
 
 ## Memory operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
