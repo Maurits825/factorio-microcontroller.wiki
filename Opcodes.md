@@ -38,9 +38,6 @@ _Note: the 24-bit literal is 2's complement_
 |ORWF,w|OR W and F. Store result in W.|F address|00001000|
 |ORWF,f|OR W and F. Store result in F.|F address|10001000|
 |ORWL|OR W and L. Store result in W.|Data|00011000|
-|ORWF,w|OR W and F. Store result in W.|F address|00001001|
-|ORWF,f|OR W and F. Store result in F.|F address|10001001|
-|ORWL|OR W and L. Store result in W.|Data|00011001|
 
 ## Memory operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
