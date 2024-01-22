@@ -78,14 +78,14 @@ _Note: the 24-bit literal is 2's complement_
 |WOUTW,2|Write W to output 2.|-|10010000|
 
 ## Other
-| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| Mnemonic| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
 |NOP| No operation.|-|00000100|
 |HALT|Stops the clock.|-|00000000|
 |PULSE|Pulses the clock output.|-|00001101|
 
 ## Integrated graphics
-| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| Mnemonic| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
 |IGRENDER| Updates the screen. |-|01010000|
 |IGCLEAR| Clears the buffer. |-|01010011|
