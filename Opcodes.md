@@ -94,7 +94,6 @@ _Note: the 24-bit literal is 2's complement_
 |IGDRAWVL| Draw vertical line from literal.| Data |01010100|
 |IGDRAWVF| Draw vertical line from memory.| F Address |01010101|
 |IGDRAWHL| Draw horizontal line from literal.| Data |01010110|
-|IGDRAWHL| Draw horizontal line from literal.| Data |01010111|
 |IGDRAWHF| Draw horizontal line from memory.| F Address |01010111|
 |IGDRAWRL| Draw rectangle from literal.| Data |01011000|
 |IGDRAWRF| Draw rectangle from memory.| F Address |01011001|
