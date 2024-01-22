@@ -85,10 +85,11 @@ _Note: the 24-bit literal is 2's complement_
 |PULSE|Pulses the clock output.|-|00001101|
 
 ## Integrated graphics
+All draw instructions write to buffer1 and the pixels shown on the screen are stored in buffer2. All draw instructions data are encoded as 6 bit numbers.
 | Mnemonic| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
-|IGRENDER| Updates the screen. |-|01010000|
-|IGCLEAR| Clears the buffer. |-|01010011|
+|IGRENDER| Write buffer1 data to buffer2. |-|01010000|
+|IGCLEAR| Clears buffer1. |-|01010011|
 |IGDRAWPL| Draw pixel from literal. | Data |01010001|
 |IGDRAWPF| Draw pixel from memory.| F Address |01010010|
 |IGDRAWVL| Draw vertical line from literal.| Data |01010100|
