@@ -83,3 +83,18 @@ _Note: the 24-bit literal is 2's complement_
 |NOP| No operation.|-|00000100|
 |HALT|Stops the clock.|-|00000000|
 |PULSE|Pulses the clock output.|-|00001101|
+
+## Integrated graphics
+| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| :------ | :------ | :------ | :------ |
+|IGRENDER| Updates the screen. |-|01010000|
+|IGCLEAR| Clears the buffer. |-|01010011|
+|IGDRAWPL| Draw pixel from literal. | Data |01010001|
+|IGDRAWPF| Draw pixel from memory.| F Address |01010010|
+|IGDRAWVL| Draw vertical line from literal.| Data |01010100|
+|IGDRAWVF| Draw vertical line from memory.| F Address |01010101|
+|IGDRAWHL| Draw horizontal line from literal.| Data |01010110|
+|IGDRAWHL| Draw horizontal line from literal.| Data |01010111|
+|IGDRAWHF| Draw horizontal line from memory.| F Address |01010111|
+|IGDRAWRL| Draw rectangle from literal.| Data |01011000|
+|IGDRAWRF| Draw rectangle from memory.| F Address |01011001|
