@@ -26,8 +26,8 @@ _Note: the 24-bit literal is 2's complement_
 |MODWF,w|Mod W by F. Store result in W.|F address|00000110|
 |MODWF,f|Mod W by F. Store result in F.|F address|10000110|
 |MODWL|Mod W by L. Store result in W.|Data|00010110|
-|ROLF|Rotate F bitwise left by one.|F address|00011010|
-|RORF|Rotate F bitwise right by one.|F address|00011011|
+|ROLF,f|Rotate F bitwise left by one.|F address|00011010|
+|RORF,f|Rotate F bitwise right by one.|F address|00011011|
 |ROLW|Rotate W bitwise left by L.|Rotate amount|00101000|
 |RORW|Rotate W bitwise right by L.|Rotate amount|00101001|
 |INCRF|Increment by one.|F address|00011100|
