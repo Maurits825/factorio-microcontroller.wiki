@@ -16,7 +16,7 @@ _Note: the 24-bit literal is 2's complement_
 |ADDWL,w|Adds W and L.|Data|00010001|
 |SUBWF,w|Adds W and negative F.|F address|00000010|
 |SUBWF,f|Adds W and negative F.|F address|10000010|
-|SUBWL|Adds W and negative L.|Data|00010010|
+|SUBWL,w|Adds W and negative L.|Data|00010010|
 |MULWF,w|Multiply W and F.|F address|00000011|
 |MULWF,f|Multiply W and F.|F address|10000011|
 |MULWL,w|Multiply W and L.|Data|00010011|
