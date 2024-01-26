@@ -28,8 +28,8 @@ _Note: the 24-bit literal is 2's complement_
 |MODWL,w|Mod W by L.|Data|00010110|
 |ROLF,f|Rotate F bitwise left by one.|F address|00011010|
 |RORF,f|Rotate F bitwise right by one.|F address|00011011|
-|ROLW,w|Rotate W bitwise left by L.|Rotate amount|00101000|
-|RORW,w|Rotate W bitwise right by L.|Rotate amount|00101001|
+|ROLWL,w|Rotate W bitwise left by L.|Rotate amount|00101000|
+|RORWL,w|Rotate W bitwise right by L.|Rotate amount|00101001|
 |INCRF|Increment by one.|F address|00011100|
 |DECRF|Decrement by one.|F address|00011101|
 |ANDWF,w|AND W and F|F address|00000111|
