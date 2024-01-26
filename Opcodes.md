@@ -34,7 +34,7 @@ _Note: the 24-bit literal is 2's complement_
 |DECRF|Decrement by one.|F address|00011101|
 |ANDWF,w|AND W and F|F address|00000111|
 |ANDWF,f|AND W and F.|F address|10000111|
-|ANDWL|AND W and L.|Data|00010111|
+|ANDWL,w|AND W and L.|Data|00010111|
 |ORWF,w|OR W and F.|F address|00001000|
 |ORWF,f|OR W and F.|F address|10001000|
 |ORWL,w|OR W and L.|Data|00011000|
