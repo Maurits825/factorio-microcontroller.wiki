@@ -9,35 +9,35 @@ Information about the mnemonic of the opcodes and what they do. Each instruction
 _Note: the 24-bit literal is 2's complement_
 
 ## ALU operations
-| Mnemonic, Operands| Description| Literal| 8-bit Opcode|
+| Mnemonic, Store result| Description| Literal| 8-bit Opcode|
 | :------ | :------ | :------ | :------ |
-|ADDWF,w|Adds W and F. Store result in W.|F address|00000001|
-|ADDWF,f|Adds W and F. Store result in F.|F address|10000001|
-|ADDWL|Adds W and L. Store result in W.|Data|00010001|
-|SUBWF,w|Adds W and negative F. Store result in W.|F address|00000010|
-|SUBWF,f|Adds W and negative F. Store result in F.|F address|10000010|
-|SUBWL|Adds W and negative L. Store result in W.|Data|00010010|
-|MULWF,w|Multiply W and F. Store result  in W.|F address|00000011|
-|MULWF,f|Multiply W and F. Store result  in F.|F address|10000011|
-|MULWL|Multiply W and L. Store result in W.|Data|00010011|
-|DIVWF,w|Divide W by F. Store result in W.|F address|00000101|
-|DIVWF,f|Divide W by F. Store result in F.|F address|10000101|
-|DIVWL|Divide W by L. Store result in W.|Data|00010101|
-|MODWF,w|Mod W by F. Store result in W.|F address|00000110|
-|MODWF,f|Mod W by F. Store result in F.|F address|10000110|
-|MODWL|Mod W by L. Store result in W.|Data|00010110|
+|ADDWF,w|Adds W and F.|F address|00000001|
+|ADDWF,f|Adds W and F.|F address|10000001|
+|ADDWL,w|Adds W and L.|Data|00010001|
+|SUBWF,w|Adds W and negative F.|F address|00000010|
+|SUBWF,f|Adds W and negative F.|F address|10000010|
+|SUBWL|Adds W and negative L.|Data|00010010|
+|MULWF,w|Multiply W and F.|F address|00000011|
+|MULWF,f|Multiply W and F.|F address|10000011|
+|MULWL,w|Multiply W and L.|Data|00010011|
+|DIVWF,w|Divide W by F.|F address|00000101|
+|DIVWF,f|Divide W by F.|F address|10000101|
+|DIVWL,w|Divide W by L.|Data|00010101|
+|MODWF,w|Mod W by F.|F address|00000110|
+|MODWF,f|Mod W by F.|F address|10000110|
+|MODWL,w|Mod W by L.|Data|00010110|
 |ROLF,f|Rotate F bitwise left by one.|F address|00011010|
 |RORF,f|Rotate F bitwise right by one.|F address|00011011|
-|ROLW|Rotate W bitwise left by L.|Rotate amount|00101000|
-|RORW|Rotate W bitwise right by L.|Rotate amount|00101001|
+|ROLW,w|Rotate W bitwise left by L.|Rotate amount|00101000|
+|RORW,w|Rotate W bitwise right by L.|Rotate amount|00101001|
 |INCRF|Increment by one.|F address|00011100|
 |DECRF|Decrement by one.|F address|00011101|
-|ANDWF,w|AND W and F. Store result in W.|F address|00000111|
-|ANDWF,f|AND W and F. Store result in F.|F address|10000111|
-|ANDWL|AND W and L. Store result in W.|Data|00010111|
-|ORWF,w|OR W and F. Store result in W.|F address|00001000|
-|ORWF,f|OR W and F. Store result in F.|F address|10001000|
-|ORWL|OR W and L. Store result in W.|Data|00011000|
+|ANDWF,w|AND W and F|F address|00000111|
+|ANDWF,f|AND W and F.|F address|10000111|
+|ANDWL|AND W and L.|Data|00010111|
+|ORWF,w|OR W and F.|F address|00001000|
+|ORWF,f|OR W and F.|F address|10001000|
+|ORWL,w|OR W and L.|Data|00011000|
 
 ## Memory operations
 | Mnemonic, Operands| Description| Literal| 8-bit Opcode|
