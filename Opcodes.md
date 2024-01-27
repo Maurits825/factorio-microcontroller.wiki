@@ -86,19 +86,19 @@ _Note: the 24-bit literal is 2's complement_
 
 ## Integrated graphics
 All draw instructions write to buffer1 or buffer2 depending on the status flags. All draw instructions data are encoded as 6 bit numbers.
-| Mnemonic| Description| Literal| 8-bit Opcode|
-| :------ | :------ | :------ | :------ |
-|IGRENDER| Write buffer1 | buffer2 to the screen buffer. |-|01010000|
-|IGCLEAR| Clears buffer1. |-|01010011|
-|IGDRAWPL| Draw pixel from literal. | Data |01010001|
-|IGDRAWPF| Draw pixel from memory.| F Address |01010010|
-|IGDRAWVL| Draw vertical line from literal.| Data |01010100|
-|IGDRAWVF| Draw vertical line from memory.| F Address |01010101|
-|IGDRAWHL| Draw horizontal line from literal.| Data |01010110|
-|IGDRAWHF| Draw horizontal line from memory.| F Address |01010111|
-|IGDRAWRL| Draw rectangle from literal.| Data |01011000|
-|IGDRAWRF| Draw rectangle from memory.| F Address |01011001|
-|IGSETFL| Set status flags from literal.| Data |01011001|
-|IGSETFF| Set status flags from memory.| F Address |01011001|
-|IGSAVE| Save buffer to buffer memory.| Data |01011001|
-|IGLOAD| Load from buffer memory.| Data  |01011001|
+| Mnemonic| Description| Literal| 8-bit Opcode| Encoded Data |
+| :------ | :------ | :------ | :------ | :------ |
+|IGRENDER| Write buffer1 |-|01010000| -|
+|IGCLEAR| Clears buffer1. |-|01010011|-|
+|IGDRAWPL| Draw pixel from literal. | Data |01010001|0-0-X-Y|
+|IGDRAWPF| Draw pixel from memory.| F Address |01010010|0-0-X-Y|
+|IGDRAWVL| Draw vertical line from literal.| Data |01010100|0-L-X-Y|
+|IGDRAWVF| Draw vertical line from memory.| F Address |01010101|0-L-X-Y|
+|IGDRAWHL| Draw horizontal line from literal.| Data |01010110|0-L-X-Y|
+|IGDRAWHF| Draw horizontal line from memory.| F Address |01010111|0-L-X-Y|
+|IGDRAWRL| Draw rectangle from literal.| Data |01011000|X2-Y2-X1-Y1|
+|IGDRAWRF| Draw rectangle from memory.| F Address |01011001|X2-Y2-X1-Y1|
+|IGSETFL| Set status flags from literal.| Data |01011001|-|
+|IGSETFF| Set status flags from memory.| F Address |01011001|-|
+|IGSAVE| Save buffer to buffer memory.| Data |01011001|-|
+|IGLOAD| Load from buffer memory.| Data  |01011001|-|
