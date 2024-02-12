@@ -88,8 +88,8 @@ _Note: the 24-bit literal is 2's complement_
 All draw instructions write to buffer1 or buffer2 depending on the status flags. All draw instructions data are encoded as 6 bit numbers.
 | Mnemonic| Description| Literal| 8-bit Opcode| Encoded Data |
 | :------ | :------ | :------ | :------ | :------ |
-|IGRENDER| Write buffer1 |-|01010000| -|
-|IGCLEAR| Clears buffer1. |-|01010011|-|
+|IGRENDER| Write to active buffer. |-|01010000| -|
+|IGCLEAR| Clear active buffer. |-|01010011|-|
 |IGDRAWPL| Draw pixel from literal. | Data |01010001|0-0-X-Y|
 |IGDRAWPF| Draw pixel from memory.| F Address |01010010|0-0-X-Y|
 |IGDRAWVL| Draw vertical line from literal.| Data |01010100|0-L-X-Y|
