@@ -5,7 +5,7 @@ The list for the mnemonic of the opcodes can be found [here](opcodes).
 Literal value can be written as:
 - binary: `0b0001`
 - hex: `0xABCD`
-- decimal: `0d5`
+- decimal: `5`
 
 For example:
 ```
@@ -24,35 +24,33 @@ This will store the contents of the W register in the `var` variable.
 Variables are scoped within functions or the main program.
 
 ## Goto Labels
-Goto labels are declared with a new line `(label)`.  
+Goto labels are declared with `LABEL (label)`.  
 For example:
 ```
-loop
+LABEL loop
 ADDWF,w 0b000000000000000000000001
 GOTO loop
 ```
 Goto labels are scoped within functions or the main program.
 
 ## Comments
-Lines starting with `#` are treated as comments
+Any text after `//` is treated as comments.
 
 ## Conditionals
-The syntax for conditionals is `(opcode),s 0b(literal)` where _s_ is the number of lines to skip (0-15)  
+The syntax for conditionals is `(opcode),s (literal)` where `s + 1` is the number of lines to skip (0-15)  
 For example:
 ```
 EQWF,0 0b000000000000000000000001
 ```
 
 ## Functions
-Functions can be declared with `FN (name) (...args)`. A function can be called with `CALL (name) (...args)`. A function must end with the `END` keyword.
+Functions can be declared with `FN (name)`. A function can be called with `CALL (name)`. A function must end with the `END` keyword.
 For example:
 ```
-VAR a
-VAR b
-CALL outputValue a b
+CALL foo
  
-FN outputValue n1 n2
-WOUTF,1 n1
-WOUTF,2 n2
+FN foo
+NOP
+RET
 END
 ```
