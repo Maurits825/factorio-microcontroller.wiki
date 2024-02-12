@@ -11,7 +11,7 @@ For example:
 ```
 MOVLW 0b000000000000000000001111
 MOVLW 0xF
-MOVLW 0d15
+MOVLW 15
 ```
 
 ## Variables
@@ -37,7 +37,7 @@ Goto labels are scoped within functions or the main program.
 Any text after `//` is treated as comments.
 
 ## Conditionals
-The syntax for conditionals is `(opcode),s (literal)` where `s + 1` is the number of lines to skip (0-15)  
+The syntax for conditionals is `(opcode),s (literal)` where `s + 1` is the number of lines to skip (0-15).  
 For example:
 ```
 EQWF,0 0b000000000000000000000001
@@ -53,4 +53,20 @@ FN foo
 NOP
 RET
 END
+```
+
+## EVPY
+The keyword `EVPY(expression)` can be used to evaluate expressions like arithmetic or bitwise operations using python syntax. These expressions are evaluated by the preprocessor.  
+For example:
+```
+IGDRAWRL EVPY((4 << 18) | (31 << 12) | (0 << 6) | (0))
+IGDRAWRL EVPY((35 << 18) | (31 << 12) | ((35-4) << 6) | (0))
+```
+
+## Defines
+Constants can be declared with `#define (name) (value)`. Defines can also be nested.  
+For example:
+```
+#define PADDLE_LENGTH 5
+#define HALF_PADDLE_LENGTH EVPY(PADDLE_LENGTH / 2)
 ```
